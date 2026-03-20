@@ -1,0 +1,2201 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Sisters Helmond | Torty na zamówienie, ciasta i mini kafejka</title>
+  <meta name="description" content="Sweet Sisters Helmond – torty na zamówienie, domowe ciasta, słodkie wypieki i klimatyczna mini kafejka w centrum Helmond. Zamów tort lub odwiedź nas na kawę i coś pysznego." />
+  <meta name="theme-color" content="#ff1178" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f7eef2;
+      --bg-soft:#fff7fb;
+      --panel:#fffafd;
+      --panel-2:#fff3f8;
+      --text:#331a27;
+      --text-soft:#6f4e5f;
+      --line:rgba(148, 49, 101, .14);
+
+      --primary:#ff1178;
+      --primary-2:#ff4b9d;
+      --primary-3:#ff86bc;
+      --primary-dark:#ca005a;
+
+      --gold:#d9b36a;
+      --gold-soft:#f4e2b8;
+
+      --shadow:0 18px 60px rgba(166, 30, 92, .10);
+      --shadow-strong:0 24px 80px rgba(186, 28, 97, .18);
+
+      --radius-xl:34px;
+      --radius-lg:24px;
+      --radius-md:18px;
+
+      --container:1280px;
+      --header-h:88px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(255,120,183,.18), transparent 30%),
+        radial-gradient(circle at top right, rgba(255,17,120,.10), transparent 28%),
+        linear-gradient(180deg, #f7edf1 0%, #fff8fb 38%, #fdf4f8 100%);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    button,input,textarea{font:inherit}
+
+    .container{
+      width:min(var(--container), calc(100% - 40px));
+      margin:0 auto;
+    }
+
+    .section{
+      position:relative;
+      padding:110px 0;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 16px;
+      border:1px solid rgba(255,17,120,.18);
+      background:rgba(255,255,255,.75);
+      color:var(--primary-dark);
+      font-size:.78rem;
+      font-weight:800;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      backdrop-filter:blur(12px);
+      box-shadow:var(--shadow);
+    }
+
+    .eyebrow::before{
+      content:"";
+      width:8px;
+      height:8px;
+      background:linear-gradient(135deg, var(--gold), #fff1c8);
+      box-shadow:0 0 0 4px rgba(217,179,106,.18);
+      flex:none;
+    }
+
+    .section-head{
+      max-width:850px;
+      margin-bottom:40px;
+    }
+
+    .section-head h2{
+      margin:20px 0 14px;
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(2.6rem, 5vw, 4.6rem);
+      line-height:.95;
+      letter-spacing:-.03em;
+      font-weight:700;
+    }
+
+    .section-head p{
+      margin:0;
+      font-size:1.06rem;
+      line-height:1.85;
+      color:var(--text-soft);
+      max-width:760px;
+    }
+
+    .site-header{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      z-index:1000;
+      transition:.35s ease;
+    }
+
+    .site-header.scrolled{
+      background:rgba(255,250,253,.86);
+      backdrop-filter:blur(18px);
+      box-shadow:0 10px 40px rgba(118, 31, 71, .08);
+      border-bottom:1px solid rgba(255,17,120,.08);
+    }
+
+    .header-inner{
+      height:var(--header-h);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:28px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      min-width:0;
+    }
+
+    .brand-badge{
+      width:54px;
+      height:54px;
+      background:
+        linear-gradient(145deg, #fff, #ffe6f2);
+      border:1px solid rgba(255,17,120,.14);
+      box-shadow:var(--shadow);
+      padding:8px;
+      flex:none;
+    }
+
+    .brand-badge img{
+      width:100%;
+      height:100%;
+      object-fit:contain;
+    }
+
+    .brand-text{
+      min-width:0;
+    }
+
+    .brand-title{
+      margin:0;
+      font-weight:900;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      font-size:.95rem;
+      color:var(--primary-dark);
+      white-space:nowrap;
+    }
+
+    .brand-sub{
+      margin:4px 0 0;
+      color:var(--text-soft);
+      font-size:.78rem;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      gap:28px;
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:24px;
+    }
+
+    .nav-links a{
+      position:relative;
+      font-weight:700;
+      color:#593447;
+      font-size:.95rem;
+    }
+
+    .nav-links a::after{
+      content:"";
+      position:absolute;
+      left:0;
+      bottom:-8px;
+      width:0;
+      height:2px;
+      background:linear-gradient(90deg,var(--primary),var(--gold));
+      transition:.28s ease;
+    }
+
+    .nav-links a:hover::after{
+      width:100%;
+    }
+
+    .header-cta{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      min-height:52px;
+      padding:0 24px;
+      background:linear-gradient(135deg,var(--primary),var(--primary-2));
+      color:#fff;
+      font-weight:800;
+      letter-spacing:.02em;
+      box-shadow:0 16px 36px rgba(255,17,120,.28);
+      transition:.28s ease;
+    }
+
+    .header-cta:hover{
+      transform:translateY(-2px);
+      box-shadow:0 20px 40px rgba(255,17,120,.34);
+    }
+
+    .menu-toggle{
+      display:none;
+      width:52px;
+      height:52px;
+      border:none;
+      background:#fff;
+      box-shadow:var(--shadow);
+      color:var(--primary-dark);
+      cursor:pointer;
+    }
+
+    .menu-toggle span{
+      display:block;
+      width:22px;
+      height:2px;
+      background:currentColor;
+      margin:5px auto;
+      transition:.28s ease;
+    }
+
+    .hero{
+      padding-top:calc(var(--header-h) + 56px);
+      padding-bottom:72px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(255,121,183,.22), transparent 24%),
+        radial-gradient(circle at 82% 8%, rgba(255,17,120,.10), transparent 22%),
+        radial-gradient(circle at 74% 62%, rgba(255,201,225,.55), transparent 24%);
+      pointer-events:none;
+    }
+
+    .hero-grid{
+      position:relative;
+      z-index:1;
+      display:grid;
+      grid-template-columns:1.03fr .97fr;
+      gap:38px;
+      align-items:center;
+    }
+
+    .hero-copy{
+      max-width:760px;
+    }
+
+    .hero-copy h1{
+      margin:26px 0 22px;
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(3.6rem, 7vw, 7.6rem);
+      line-height:.9;
+      letter-spacing:-.05em;
+      font-weight:700;
+      color:#381a2b;
+    }
+
+    .hero-copy h1 .gradient{
+      display:block;
+      background:linear-gradient(135deg,var(--primary-dark),var(--primary),var(--gold));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      background-clip:text;
+      color:transparent;
+    }
+
+    .hero-copy p{
+      margin:0 0 34px;
+      font-size:1.12rem;
+      line-height:1.95;
+      color:var(--text-soft);
+      max-width:670px;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:16px;
+      margin-bottom:34px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-height:60px;
+      padding:0 28px;
+      font-weight:800;
+      transition:.28s ease;
+      cursor:pointer;
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg,var(--primary-dark),var(--primary),var(--primary-2));
+      color:#fff;
+      box-shadow:0 20px 46px rgba(255,17,120,.28);
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-3px);
+      box-shadow:0 26px 56px rgba(255,17,120,.34);
+    }
+
+    .btn-secondary{
+      background:rgba(255,255,255,.82);
+      color:var(--text);
+      border:1px solid rgba(255,17,120,.14);
+      box-shadow:var(--shadow);
+    }
+
+    .btn-secondary:hover{
+      transform:translateY(-3px);
+      background:#fff;
+    }
+
+    .hero-stats{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:16px;
+      max-width:760px;
+    }
+
+    .stat{
+      background:rgba(255,255,255,.8);
+      border:1px solid rgba(255,17,120,.12);
+      box-shadow:var(--shadow);
+      padding:24px 22px;
+      backdrop-filter:blur(10px);
+    }
+
+    .stat strong{
+      display:block;
+      font-size:1.8rem;
+      line-height:1;
+      color:var(--primary-dark);
+      margin-bottom:10px;
+    }
+
+    .stat span{
+      display:block;
+      color:var(--text-soft);
+      font-size:.95rem;
+      line-height:1.6;
+      font-weight:600;
+    }
+
+    .hero-visual{
+      position:relative;
+      min-height:760px;
+    }
+
+    .hero-card-main{
+      position:absolute;
+      right:0;
+      top:22px;
+      width:82%;
+      height:520px;
+      overflow:hidden;
+      box-shadow:var(--shadow-strong);
+      border:1px solid rgba(255,255,255,.55);
+      background:#fff;
+    }
+
+    .hero-card-main img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .hero-card-secondary{
+      position:absolute;
+      left:0;
+      bottom:28px;
+      width:48%;
+      height:300px;
+      overflow:hidden;
+      box-shadow:var(--shadow-strong);
+      border:1px solid rgba(255,255,255,.6);
+      background:#fff;
+    }
+
+    .hero-card-secondary img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .hero-float{
+      position:absolute;
+      right:30px;
+      bottom:40px;
+      width:270px;
+      background:rgba(255,250,253,.92);
+      border:1px solid rgba(255,17,120,.12);
+      box-shadow:var(--shadow);
+      padding:24px;
+      backdrop-filter:blur(14px);
+    }
+
+    .hero-float .mini-label{
+      display:inline-block;
+      font-size:.72rem;
+      letter-spacing:.18em;
+      font-weight:900;
+      text-transform:uppercase;
+      color:var(--primary-dark);
+      margin-bottom:10px;
+    }
+
+    .hero-float h3{
+      margin:0 0 10px;
+      font-size:1.35rem;
+      line-height:1.2;
+    }
+
+    .hero-float p{
+      margin:0 0 16px;
+      color:var(--text-soft);
+      line-height:1.7;
+      font-size:.95rem;
+    }
+
+    .hero-float .mini-note{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      color:#6c4157;
+      font-weight:700;
+      font-size:.9rem;
+    }
+
+    .hero-float .mini-dot{
+      width:10px;
+      height:10px;
+      background:linear-gradient(135deg,var(--gold),#fff1cb);
+      box-shadow:0 0 0 6px rgba(217,179,106,.16);
+      flex:none;
+    }
+
+    .shape,
+    .shape-2,
+    .shape-3{
+      position:absolute;
+      z-index:0;
+      pointer-events:none;
+      filter:blur(6px);
+      opacity:.55;
+    }
+
+    .shape{
+      width:180px;
+      height:180px;
+      left:-30px;
+      top:90px;
+      background:radial-gradient(circle at center, rgba(255,17,120,.22), transparent 65%);
+    }
+
+    .shape-2{
+      width:220px;
+      height:220px;
+      right:120px;
+      top:0;
+      background:radial-gradient(circle at center, rgba(255,170,207,.30), transparent 70%);
+    }
+
+    .shape-3{
+      width:300px;
+      height:300px;
+      right:-80px;
+      bottom:-80px;
+      background:radial-gradient(circle at center, rgba(255,17,120,.14), transparent 68%);
+    }
+
+    .lux-grid{
+      display:grid;
+      grid-template-columns:repeat(4, minmax(0,1fr));
+      gap:22px;
+    }
+
+    .lux-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,247,251,.94));
+      border:1px solid rgba(255,17,120,.10);
+      box-shadow:var(--shadow);
+      padding:30px 26px;
+      position:relative;
+      overflow:hidden;
+      transition:.3s ease;
+    }
+
+    .lux-card::before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:0;
+      width:100%;
+      height:4px;
+      background:linear-gradient(90deg,var(--primary),var(--gold),var(--primary-3));
+      transform:scaleX(.32);
+      transform-origin:left;
+      transition:.3s ease;
+    }
+
+    .lux-card:hover{
+      transform:translateY(-8px);
+      box-shadow:var(--shadow-strong);
+    }
+
+    .lux-card:hover::before{
+      transform:scaleX(1);
+    }
+
+    .lux-card .icon{
+      width:58px;
+      height:58px;
+      display:grid;
+      place-items:center;
+      font-size:1.5rem;
+      margin-bottom:20px;
+      background:linear-gradient(145deg,#fff,#ffeaf4);
+      border:1px solid rgba(255,17,120,.12);
+      color:var(--primary-dark);
+      box-shadow:var(--shadow);
+    }
+
+    .lux-card h3{
+      margin:0 0 12px;
+      font-size:1.18rem;
+      line-height:1.25;
+    }
+
+    .lux-card p{
+      margin:0;
+      color:var(--text-soft);
+      line-height:1.85;
+      font-size:.98rem;
+    }
+
+    .about-wrap{
+      display:grid;
+      grid-template-columns:1fr 1.02fr;
+      gap:34px;
+      align-items:stretch;
+    }
+
+    .about-visual{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+      min-height:640px;
+    }
+
+    .about-visual .tall,
+    .about-visual .small{
+      overflow:hidden;
+      box-shadow:var(--shadow-strong);
+      background:#fff;
+      border:1px solid rgba(255,255,255,.7);
+    }
+
+    .about-visual .tall{
+      height:100%;
+    }
+
+    .about-visual .stack{
+      display:grid;
+      gap:18px;
+      grid-template-rows:1fr 1fr;
+    }
+
+    .about-visual img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .55s ease;
+    }
+
+    .about-visual .tall:hover img,
+    .about-visual .small:hover img{
+      transform:scale(1.05);
+    }
+
+    .about-copy{
+      background:linear-gradient(180deg, rgba(255,255,255,.84), rgba(255,247,251,.9));
+      border:1px solid rgba(255,17,120,.11);
+      box-shadow:var(--shadow);
+      padding:44px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .about-copy::after{
+      content:"";
+      position:absolute;
+      right:-70px;
+      bottom:-70px;
+      width:220px;
+      height:220px;
+      background:radial-gradient(circle at center, rgba(255,17,120,.12), transparent 68%);
+      pointer-events:none;
+    }
+
+    .about-copy h3{
+      margin:22px 0 18px;
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(2.2rem, 4vw, 3.7rem);
+      line-height:.98;
+      letter-spacing:-.03em;
+    }
+
+    .about-copy p{
+      margin:0 0 18px;
+      color:var(--text-soft);
+      font-size:1.02rem;
+      line-height:1.95;
+    }
+
+    .about-points{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:16px;
+      margin:30px 0 34px;
+    }
+
+    .about-point{
+      background:rgba(255,255,255,.78);
+      border:1px solid rgba(255,17,120,.10);
+      padding:18px 18px 16px;
+    }
+
+    .about-point strong{
+      display:block;
+      font-size:1rem;
+      margin-bottom:8px;
+      color:#4c2138;
+    }
+
+    .about-point span{
+      color:var(--text-soft);
+      font-size:.94rem;
+      line-height:1.7;
+    }
+
+    .signature-strip{
+      display:flex;
+      flex-wrap:wrap;
+      gap:14px;
+    }
+
+    .sig-item{
+      padding:12px 16px;
+      background:#fff;
+      border:1px solid rgba(255,17,120,.10);
+      box-shadow:var(--shadow);
+      color:#6d4057;
+      font-weight:700;
+      font-size:.92rem;
+    }
+
+    .gallery{
+      padding-top:100px;
+    }
+
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr .9fr;
+      gap:18px;
+      grid-auto-rows:260px;
+    }
+
+    .gallery-item{
+      position:relative;
+      overflow:hidden;
+      background:#fff;
+      box-shadow:var(--shadow-strong);
+      border:1px solid rgba(255,255,255,.75);
+      cursor:pointer;
+    }
+
+    .gallery-item.large{
+      grid-row:span 2;
+    }
+
+    .gallery-item.wide{
+      grid-column:span 2;
+    }
+
+    .gallery-item img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .7s ease;
+    }
+
+    .gallery-item::after{
+      content:"Zobacz zdjęcie";
+      position:absolute;
+      left:20px;
+      bottom:20px;
+      padding:10px 14px;
+      background:rgba(255,250,253,.88);
+      color:var(--primary-dark);
+      font-weight:800;
+      font-size:.86rem;
+      letter-spacing:.04em;
+      border:1px solid rgba(255,17,120,.1);
+      opacity:0;
+      transform:translateY(14px);
+      transition:.35s ease;
+    }
+
+    .gallery-item:hover img{
+      transform:scale(1.08);
+    }
+
+    .gallery-item:hover::after{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .offer-grid{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:22px;
+    }
+
+    .offer-card{
+      background:linear-gradient(180deg,#fff,#fff7fb);
+      box-shadow:var(--shadow);
+      border:1px solid rgba(255,17,120,.10);
+      overflow:hidden;
+      transition:.3s ease;
+    }
+
+    .offer-card:hover{
+      transform:translateY(-8px);
+      box-shadow:var(--shadow-strong);
+    }
+
+    .offer-media{
+      height:250px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .offer-media img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .65s ease;
+    }
+
+    .offer-card:hover .offer-media img{
+      transform:scale(1.08);
+    }
+
+    .offer-body{
+      padding:26px 24px 28px;
+    }
+
+    .offer-top{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      gap:16px;
+      margin-bottom:14px;
+    }
+
+    .offer-top h3{
+      margin:0;
+      font-size:1.22rem;
+      line-height:1.25;
+    }
+
+    .offer-pill{
+      flex:none;
+      padding:8px 12px;
+      background:#fff;
+      border:1px solid rgba(255,17,120,.12);
+      color:var(--primary-dark);
+      font-size:.74rem;
+      font-weight:900;
+      letter-spacing:.16em;
+      text-transform:uppercase;
+      box-shadow:var(--shadow);
+    }
+
+    .offer-body p{
+      margin:0 0 18px;
+      color:var(--text-soft);
+      line-height:1.85;
+      font-size:.97rem;
+    }
+
+    .offer-list{
+      display:grid;
+      gap:10px;
+      margin:0;
+      padding:0;
+      list-style:none;
+    }
+
+    .offer-list li{
+      position:relative;
+      padding-left:20px;
+      color:#5b3548;
+      font-weight:600;
+      line-height:1.6;
+      font-size:.95rem;
+    }
+
+    .offer-list li::before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:.62em;
+      width:8px;
+      height:8px;
+      background:linear-gradient(135deg,var(--primary),var(--gold));
+    }
+
+    .custom-wrap{
+      display:grid;
+      grid-template-columns:.96fr 1.04fr;
+      gap:24px;
+      align-items:stretch;
+    }
+
+    .custom-panel{
+      background:linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,245,250,.94));
+      border:1px solid rgba(255,17,120,.10);
+      box-shadow:var(--shadow-strong);
+      padding:42px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .custom-panel::before{
+      content:"";
+      position:absolute;
+      left:-40px;
+      top:-40px;
+      width:180px;
+      height:180px;
+      background:radial-gradient(circle at center, rgba(255,17,120,.12), transparent 68%);
+      pointer-events:none;
+    }
+
+    .custom-panel h3{
+      margin:22px 0 18px;
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(2.4rem, 4vw, 3.8rem);
+      line-height:.96;
+    }
+
+    .custom-panel p{
+      margin:0 0 16px;
+      color:var(--text-soft);
+      line-height:1.95;
+      font-size:1.01rem;
+    }
+
+    .steps{
+      display:grid;
+      gap:16px;
+      margin-top:28px;
+    }
+
+    .step{
+      display:grid;
+      grid-template-columns:64px 1fr;
+      gap:16px;
+      align-items:start;
+      padding:18px;
+      background:rgba(255,255,255,.78);
+      border:1px solid rgba(255,17,120,.10);
+    }
+
+    .step-num{
+      width:64px;
+      height:64px;
+      display:grid;
+      place-items:center;
+      font-weight:900;
+      color:var(--primary-dark);
+      background:linear-gradient(145deg,#fff,#ffe8f3);
+      border:1px solid rgba(255,17,120,.12);
+      box-shadow:var(--shadow);
+      font-size:1.1rem;
+    }
+
+    .step h4{
+      margin:2px 0 8px;
+      font-size:1.05rem;
+    }
+
+    .step p{
+      margin:0;
+      font-size:.96rem;
+      line-height:1.75;
+    }
+
+    .custom-gallery{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .custom-gallery .photo{
+      min-height:300px;
+      overflow:hidden;
+      box-shadow:var(--shadow-strong);
+      background:#fff;
+      border:1px solid rgba(255,255,255,.72);
+    }
+
+    .custom-gallery .photo.tall{
+      min-height:620px;
+      grid-row:span 2;
+    }
+
+    .custom-gallery img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .6s ease;
+    }
+
+    .custom-gallery .photo:hover img{
+      transform:scale(1.06);
+    }
+
+    .reviews-grid{
+      display:grid;
+      grid-template-columns:1.12fr .88fr;
+      gap:24px;
+      align-items:stretch;
+    }
+
+    .rating-card{
+      background:linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-2));
+      color:#fff;
+      padding:42px;
+      box-shadow:var(--shadow-strong);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .rating-card::before{
+      content:"";
+      position:absolute;
+      right:-70px;
+      top:-70px;
+      width:220px;
+      height:220px;
+      border:1px solid rgba(255,255,255,.14);
+      transform:rotate(45deg);
+    }
+
+    .rating-card .mini{
+      display:inline-block;
+      margin-bottom:14px;
+      letter-spacing:.2em;
+      text-transform:uppercase;
+      font-size:.76rem;
+      font-weight:900;
+      color:#ffe4f0;
+    }
+
+    .rating-card .big{
+      font-size:5rem;
+      line-height:.88;
+      font-weight:900;
+      margin:0 0 10px;
+    }
+
+    .stars{
+      font-size:1.3rem;
+      letter-spacing:6px;
+      color:#fff2ba;
+      margin-bottom:18px;
+    }
+
+    .rating-card p{
+      margin:0;
+      line-height:1.9;
+      max-width:560px;
+      color:#fff1f7;
+      font-size:1rem;
+    }
+
+    .quote-list{
+      display:grid;
+      gap:18px;
+    }
+
+    .quote{
+      background:rgba(255,255,255,.9);
+      border:1px solid rgba(255,17,120,.10);
+      box-shadow:var(--shadow);
+      padding:28px;
+      position:relative;
+    }
+
+    .quote::before{
+      content:"“";
+      position:absolute;
+      top:10px;
+      left:16px;
+      font-family:'Cormorant Garamond', serif;
+      font-size:4rem;
+      line-height:1;
+      color:rgba(255,17,120,.16);
+    }
+
+    .quote p{
+      margin:0 0 20px;
+      color:#5d384b;
+      line-height:1.9;
+      font-size:1rem;
+      position:relative;
+      z-index:1;
+    }
+
+    .quote strong{
+      display:block;
+      color:var(--primary-dark);
+      font-size:.94rem;
+      letter-spacing:.06em;
+      text-transform:uppercase;
+    }
+
+    .visit-wrap{
+      display:grid;
+      grid-template-columns:.95fr 1.05fr;
+      gap:24px;
+    }
+
+    .info-panel{
+      background:linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,245,250,.92));
+      border:1px solid rgba(255,17,120,.10);
+      box-shadow:var(--shadow-strong);
+      padding:42px;
+    }
+
+    .info-panel h3{
+      margin:18px 0 16px;
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(2.3rem, 4vw, 3.7rem);
+      line-height:.96;
+    }
+
+    .info-panel p{
+      margin:0 0 26px;
+      color:var(--text-soft);
+      line-height:1.9;
+    }
+
+    .contact-list{
+      display:grid;
+      gap:14px;
+      margin:0 0 28px;
+    }
+
+    .contact-item{
+      display:grid;
+      grid-template-columns:60px 1fr;
+      gap:16px;
+      align-items:start;
+      padding:18px;
+      background:#fff;
+      border:1px solid rgba(255,17,120,.10);
+      box-shadow:var(--shadow);
+    }
+
+    .contact-icon{
+      width:60px;
+      height:60px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(145deg,#fff,#ffe7f2);
+      border:1px solid rgba(255,17,120,.12);
+      color:var(--primary-dark);
+      font-size:1.2rem;
+      font-weight:900;
+    }
+
+    .contact-item strong{
+      display:block;
+      margin-bottom:6px;
+      font-size:1rem;
+      color:#4b2036;
+    }
+
+    .contact-item span,
+    .contact-item a{
+      color:var(--text-soft);
+      line-height:1.7;
+      word-break:break-word;
+    }
+
+    .hours{
+      background:#fff;
+      border:1px solid rgba(255,17,120,.10);
+      box-shadow:var(--shadow);
+      padding:22px;
+    }
+
+    .hours h4{
+      margin:0 0 18px;
+      font-size:1.08rem;
+      color:#4c2036;
+    }
+
+    .hours-row{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      padding:12px 0;
+      border-bottom:1px dashed rgba(255,17,120,.12);
+      color:#643d52;
+      font-weight:600;
+    }
+
+    .hours-row:last-child{
+      border-bottom:none;
+      padding-bottom:0;
+    }
+
+    .map-card{
+      position:relative;
+      min-height:100%;
+      overflow:hidden;
+      box-shadow:var(--shadow-strong);
+      border:1px solid rgba(255,255,255,.75);
+      background:#fff;
+    }
+
+    .map-overlay{
+      position:absolute;
+      inset:0;
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-end;
+      padding:28px;
+      background:linear-gradient(180deg, rgba(25,12,20,0) 10%, rgba(41,18,31,.68) 100%);
+      color:#fff;
+    }
+
+    .map-overlay h4{
+      margin:0 0 10px;
+      font-size:1.5rem;
+    }
+
+    .map-overlay p{
+      margin:0 0 18px;
+      max-width:540px;
+      line-height:1.8;
+      color:#ffeef6;
+    }
+
+    .map-overlay a{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-height:52px;
+      padding:0 22px;
+      background:rgba(255,255,255,.92);
+      color:var(--primary-dark);
+      font-weight:800;
+      width:max-content;
+    }
+
+    .cta{
+      padding:0 0 120px;
+    }
+
+    .cta-box{
+      position:relative;
+      overflow:hidden;
+      padding:58px 52px;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(255,255,255,.18), transparent 24%),
+        radial-gradient(circle at 90% 15%, rgba(255,255,255,.12), transparent 20%),
+        linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 52%, var(--primary-2) 100%);
+      box-shadow:var(--shadow-strong);
+      color:#fff;
+    }
+
+    .cta-box::before{
+      content:"";
+      position:absolute;
+      inset:auto -80px -100px auto;
+      width:260px;
+      height:260px;
+      border:1px solid rgba(255,255,255,.18);
+      transform:rotate(45deg);
+    }
+
+    .cta-grid{
+      display:grid;
+      grid-template-columns:1fr auto;
+      gap:28px;
+      align-items:center;
+      position:relative;
+      z-index:1;
+    }
+
+    .cta h3{
+      margin:0 0 14px;
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(2.5rem, 4vw, 4.1rem);
+      line-height:.95;
+    }
+
+    .cta p{
+      margin:0;
+      max-width:800px;
+      line-height:1.9;
+      color:#fff1f7;
+      font-size:1.03rem;
+    }
+
+    .cta-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:14px;
+      justify-content:flex-end;
+    }
+
+    .cta .btn-light{
+      background:#fff;
+      color:var(--primary-dark);
+      box-shadow:0 16px 36px rgba(0,0,0,.16);
+    }
+
+    .cta .btn-outline{
+      color:#fff;
+      border:1px solid rgba(255,255,255,.34);
+      background:rgba(255,255,255,.08);
+      backdrop-filter:blur(10px);
+    }
+
+    .site-footer{
+      padding:32px 0 48px;
+      border-top:1px solid rgba(255,17,120,.08);
+      background:rgba(255,249,252,.72);
+    }
+
+    .footer-inner{
+      display:flex;
+      justify-content:space-between;
+      gap:24px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .footer-brand img{
+      width:44px;
+      height:44px;
+      object-fit:contain;
+      background:#fff;
+      padding:6px;
+      border:1px solid rgba(255,17,120,.10);
+      box-shadow:var(--shadow);
+    }
+
+    .footer-brand-text strong{
+      display:block;
+      font-size:.94rem;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      color:var(--primary-dark);
+    }
+
+    .footer-brand-text span{
+      color:var(--text-soft);
+      font-size:.86rem;
+    }
+
+    .footer-links{
+      display:flex;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+
+    .footer-links a{
+      color:#6d4157;
+      font-weight:700;
+      font-size:.94rem;
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(36px);
+      transition:opacity .8s ease, transform .8s ease;
+    }
+
+    .reveal.visible{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .lightbox{
+      position:fixed;
+      inset:0;
+      background:rgba(23,9,17,.86);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+      z-index:2000;
+      opacity:0;
+      pointer-events:none;
+      transition:.3s ease;
+    }
+
+    .lightbox.open{
+      opacity:1;
+      pointer-events:auto;
+    }
+
+    .lightbox img{
+      max-width:min(1200px, 100%);
+      max-height:88vh;
+      object-fit:contain;
+      box-shadow:0 24px 80px rgba(0,0,0,.34);
+      background:#fff;
+    }
+
+    .lightbox-close{
+      position:absolute;
+      top:24px;
+      right:24px;
+      width:54px;
+      height:54px;
+      border:none;
+      background:#fff;
+      color:var(--primary-dark);
+      font-size:1.4rem;
+      cursor:pointer;
+      box-shadow:var(--shadow);
+    }
+
+    @media (max-width: 1180px){
+      .hero-grid,
+      .about-wrap,
+      .custom-wrap,
+      .reviews-grid,
+      .visit-wrap,
+      .cta-grid{
+        grid-template-columns:1fr;
+      }
+
+      .hero-visual{
+        min-height:680px;
+      }
+
+      .hero-card-main{
+        width:76%;
+      }
+
+      .hero-card-secondary{
+        width:42%;
+      }
+
+      .lux-grid,
+      .offer-grid{
+        grid-template-columns:repeat(2, minmax(0,1fr));
+      }
+
+      .gallery-grid{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .gallery-item.wide{
+        grid-column:span 1;
+      }
+
+      .cta-actions{
+        justify-content:flex-start;
+      }
+    }
+
+    @media (max-width: 920px){
+      :root{
+        --header-h:80px;
+      }
+
+      .nav{
+        position:fixed;
+        top:var(--header-h);
+        left:16px;
+        right:16px;
+        background:rgba(255,250,253,.96);
+        backdrop-filter:blur(16px);
+        border:1px solid rgba(255,17,120,.10);
+        box-shadow:var(--shadow-strong);
+        padding:22px;
+        flex-direction:column;
+        align-items:stretch;
+        gap:18px;
+        opacity:0;
+        pointer-events:none;
+        transform:translateY(-14px);
+        transition:.28s ease;
+      }
+
+      .nav.open{
+        opacity:1;
+        pointer-events:auto;
+        transform:translateY(0);
+      }
+
+      .nav-links{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:18px;
+      }
+
+      .menu-toggle{
+        display:block;
+      }
+
+      .header-cta.desktop-only{
+        display:none;
+      }
+
+      .hero{
+        padding-top:calc(var(--header-h) + 30px);
+      }
+
+      .hero-copy h1{
+        font-size:clamp(3rem, 13vw, 5rem);
+      }
+
+      .hero-stats{
+        grid-template-columns:1fr;
+      }
+
+      .hero-visual{
+        min-height:auto;
+        display:grid;
+        gap:18px;
+      }
+
+      .hero-card-main,
+      .hero-card-secondary,
+      .hero-float{
+        position:relative;
+        width:100%;
+        height:auto;
+        inset:auto;
+      }
+
+      .hero-card-main{height:420px}
+      .hero-card-secondary{height:280px}
+
+      .lux-grid,
+      .offer-grid,
+      .about-points,
+      .custom-gallery,
+      .gallery-grid{
+        grid-template-columns:1fr;
+      }
+
+      .gallery-item.large,
+      .gallery-item.wide{
+        grid-row:span 1;
+        grid-column:span 1;
+      }
+
+      .about-visual{
+        grid-template-columns:1fr;
+        min-height:auto;
+      }
+
+      .about-visual .stack{
+        grid-template-rows:auto;
+      }
+
+      .about-visual .tall,
+      .about-visual .small{
+        min-height:320px;
+      }
+
+      .custom-gallery .photo.tall{
+        min-height:340px;
+        grid-row:span 1;
+      }
+
+      .cta-box,
+      .info-panel,
+      .custom-panel,
+      .about-copy,
+      .rating-card{
+        padding:34px 24px;
+      }
+    }
+
+    @media (max-width: 560px){
+      .container{
+        width:min(var(--container), calc(100% - 24px));
+      }
+
+      .section{
+        padding:84px 0;
+      }
+
+      .hero-actions,
+      .cta-actions{
+        flex-direction:column;
+        align-items:stretch;
+      }
+
+      .btn,
+      .header-cta{
+        width:100%;
+      }
+
+      .brand-title{
+        font-size:.84rem;
+      }
+
+      .brand-sub{
+        font-size:.7rem;
+      }
+
+      .footer-inner{
+        align-items:flex-start;
+        flex-direction:column;
+      }
+
+      .contact-item{
+        grid-template-columns:1fr;
+      }
+
+      .step{
+        grid-template-columns:1fr;
+      }
+
+      .step-num{
+        width:56px;
+        height:56px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Sweet Sisters Helmond">
+        <div class="brand-badge">
+          <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/553962681_1338559341607444_50220674281910498_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=Gj0U_rknSd4Q7kNvwErNa3b&_nc_oc=AdryeBCPbCSETwg-Gh1hKIgmy1e52AOEC4PfllhnteROJPI1zy0XA9lcUHYcUGoxLqE&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=nT9aWNYg9F3scR1LwGk0GQ&_nc_ss=7a30f&oh=00_AfybqLVFGBsgy9H4tsztGcudjQHk6adG5BmzDGI6KVbkcA&oe=69C352F2" alt="Sweet Sisters Helmond logo">
+        </div>
+        <div class="brand-text">
+          <p class="brand-title">Sweet Sisters</p>
+          <p class="brand-sub">Helmond</p>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mobileNav">
+        <div class="nav-links">
+          <a href="#o-nas">O nas</a>
+          <a href="#oferta">Oferta</a>
+          <a href="#torty">Torty</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#opinie">Opinie</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+        <a href="tel:+31682349097" class="header-cta">Zadzwoń teraz</a>
+      </nav>
+
+      <a href="tel:+31682349097" class="header-cta desktop-only">Zamów wypieki</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="shape"></div>
+      <div class="shape-2"></div>
+      <div class="shape-3"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Ciasta • Torty • Mini kafejka</span>
+          <h1>
+            Słodkie miejsce,
+            <span class="gradient">które robi efekt wow.</span>
+          </h1>
+          <p>
+            Sweet Sisters Helmond to wyjątkowa przestrzeń dla osób, które kochają piękne torty,
+            świeże wypieki, domowy smak i klimat małej, eleganckiej kafejki. Tworzymy słodkości
+            na zamówienie, przygotowujemy torty na ważne okazje i zapraszamy na pyszną kawę
+            z ciastem w samym sercu Helmond.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:+31682349097" class="btn btn-primary">Zamów telefonicznie</a>
+            <a href="#galeria" class="btn btn-secondary">Zobacz nasze wypieki</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>63+</strong>
+              <span>pozytywnych opinii i 100% poleceń od klientów</span>
+            </div>
+            <div class="stat">
+              <strong>Torty</strong>
+              <span>na urodziny, śluby, chrzciny i wyjątkowe okazje</span>
+            </div>
+            <div class="stat">
+              <strong>Kafejka</strong>
+              <span>pyszna kawa, świeże ciasta i przytulny klimat na miejscu</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card-main">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/651225712_1492828092847234_2316156998118266344_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=I9lxWQNQhLcQ7kNvwGZvQKM&_nc_oc=Adpp7Qs6pzAerX86V4PsY4DfI4lARDp8PZ_PWNbh80wxxVKKRvJZYEPOzqzjFuVI2O8&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=7PaQnY-oetk6yrxbVRGzNQ&_nc_ss=7a30f&oh=00_AfxK-yWSMi0RqunsgstEaZ-r3y3l-PlIESqMEVy8Lvr5Sw&oe=69C33711" alt="Wypieki Sweet Sisters Helmond">
+          </div>
+
+          <div class="hero-card-secondary">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/649531280_1492828089513901_368287922554906802_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_ohc=CtpUD8bKPccQ7kNvwHzoGTv&_nc_oc=AdpZLSfSPBLZPVf33TZ9XrU4FVreDoiAmlRxUE0s26YgtdEYeKbG4a_fQu5GgAfLrvc&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=cOcDdFOKqRRdsnmdyAYm-Q&_nc_ss=7a30f&oh=00_AfyhhBgyINo_9if1wA8yz7-umAOaQHC6ix5yaku7vsv3vg&oe=69C33035" alt="Tort i słodkości">
+          </div>
+
+          <div class="hero-float">
+            <span class="mini-label">Sweet Sisters Helmond</span>
+            <h3>Słodkości robione z sercem</h3>
+            <p>
+              Piękne wykonanie, dopracowane detale i smak, do którego klienci chcą wracać.
+            </p>
+            <div class="mini-note">
+              <span class="mini-dot"></span>
+              Markt 203, 5701RJ Helmond
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="lux-grid">
+          <div class="lux-card reveal">
+            <div class="icon">✦</div>
+            <h3>Wypieki premium</h3>
+            <p>
+              Każdy tort i każde ciasto przygotowujemy z dbałością o smak, estetykę
+              i efekt końcowy, który naprawdę robi wrażenie.
+            </p>
+          </div>
+
+          <div class="lux-card reveal">
+            <div class="icon">♡</div>
+            <h3>Torty na zamówienie</h3>
+            <p>
+              Realizujemy zamówienia na ważne chwile – od kameralnych urodzin po
+              duże rodzinne i ślubne uroczystości.
+            </p>
+          </div>
+
+          <div class="lux-card reveal">
+            <div class="icon">☕</div>
+            <h3>Mini kafejka</h3>
+            <p>
+              Przyjdź na miejscu na pyszną kawę, chwilę relaksu i świeże ciasto
+              w kobiecym, przytulnym klimacie.
+            </p>
+          </div>
+
+          <div class="lux-card reveal">
+            <div class="icon">★</div>
+            <h3>Uwielbiane przez klientów</h3>
+            <p>
+              100% poleceń i dziesiątki świetnych opinii potwierdzają, że to miejsce,
+              do którego chce się wracać.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="o-nas">
+      <div class="container about-wrap">
+        <div class="about-visual reveal">
+          <div class="tall">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/650971051_1492828076180569_318469688470430391_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=vfpSf0Svu-MQ7kNvwGwvo7s&_nc_oc=AdpI4jrW145YvSv8tMjgADd2j5QY_c-AGBuV-PbaPyWCahrp5887KG6lndnFTHpkOps&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=32dWWMU1Vb9J7D2pnsO3oA&_nc_ss=7a30f&oh=00_AfwazemObNA4YMDIWoO_FgY-boWnImYaC6-q5ufUZBxu8w&oe=69C33FC7" alt="Ciasta Sweet Sisters">
+          </div>
+          <div class="stack">
+            <div class="small">
+              <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/653712491_1492828079513902_7016381654387542900_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_ohc=UTZSnS30wqUQ7kNvwFLdyhC&_nc_oc=AdpRvOd1UmYIqRRTAr6W-4frJLvj6yQQhH-PlPFn6I48xLpF9pOCGDdao3ubfBC3-DY&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=IhqiuFtO-yM2grI1PlXEBQ&_nc_ss=7a30f&oh=00_Afwi6WxMJurBVlyRw44G5iYIgsGWapwAxEHbvnKdlE8uWA&oe=69C34B94" alt="Wypieki premium">
+            </div>
+            <div class="small">
+              <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/651412806_1492828096180567_5705757916829207303_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_ohc=c5Hm61fTjwEQ7kNvwEYXASq&_nc_oc=AdomqBxcDoiL5OjK9MTba1sE8Dpdzt2eoOnAAggEPLau6RBf4jVD7oE0xdxAR8bXq28&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=PuVuQfMZ-dleYX-K9Sab4w&_nc_ss=7a30f&oh=00_AfyaGIbW7SdPkplX479rS_eGfHhovsfQ0UgXlagd8D0KEQ&oe=69C32B22" alt="Kawa i deser">
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <span class="eyebrow">Miejsce z charakterem</span>
+          <h3>Nie tylko cukiernia. To słodkie doświadczenie.</h3>
+          <p>
+            Sweet Sisters Helmond to miejsce stworzone dla osób, które kochają jakość,
+            estetykę i prawdziwy smak. W naszej ofercie znajdziesz zarówno torty na zamówienie,
+            jak i ciasta, drożdżówki oraz słodkości idealne na szybką kawę, spokojne spotkanie
+            lub wyjątkową okazję.
+          </p>
+          <p>
+            Design marki opiera się na eleganckim, kobiecym klimacie – nowoczesnym, luksusowym,
+            ale jednocześnie ciepłym i przyjaznym. Dokładnie taki sam charakter ma nasza oferta:
+            piękna wizualnie i pyszna w środku.
+          </p>
+
+          <div class="about-points">
+            <div class="about-point">
+              <strong>Świeżość i smak</strong>
+              <span>Wypieki, do których chce się wracać – nie tylko na zdjęcia, ale przede wszystkim dla smaku.</span>
+            </div>
+            <div class="about-point">
+              <strong>Piękne wykonanie</strong>
+              <span>Każdy detal ma znaczenie, dlatego nasze torty i ciasta zachwycają już od pierwszego spojrzenia.</span>
+            </div>
+            <div class="about-point">
+              <strong>Na miejscu i na zamówienie</strong>
+              <span>Możesz usiąść na kawę albo zamówić tort stworzony specjalnie na Twoją okazję.</span>
+            </div>
+            <div class="about-point">
+              <strong>Lokalnie w Helmond</strong>
+              <span>Jesteśmy w centrum miasta, dzięki czemu łatwo nas odwiedzić lub odebrać zamówienie.</span>
+            </div>
+          </div>
+
+          <div class="signature-strip">
+            <div class="sig-item">100% poleca</div>
+            <div class="sig-item">63 pozytywne opinie</div>
+            <div class="sig-item">Torty ślubne i okolicznościowe</div>
+            <div class="sig-item">Kawa i ciasto na miejscu</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Galeria słodkości</span>
+          <h2>Wyglądają obłędnie. Smakują jeszcze lepiej.</h2>
+          <p>
+            Zobacz wybrane realizacje i klimat miejsca. Ta galeria została ułożona tak,
+            aby od pierwszego wejścia budować efekt premium, apetyt i zaufanie.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item large reveal">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/651382861_1492828042847239_5028012688519762880_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=gWhpc0ZWNbYQ7kNvwGJOYDf&_nc_oc=AdqXvQPQabAwmhEx4MciGqUbKPW6rR0gov9zJQPBx_ADuz8mfJPQBhwbEWIj6dtix9U&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=xeTQrnSVQ4crHUHiDBVB1w&_nc_ss=7a30f&oh=00_AfzKV8iZcXRW3ROTakYlndktzfI6BItc2YlMooicG7frOw&oe=69C327AE" alt="Słodki stół">
+          </div>
+          <div class="gallery-item reveal">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/653711502_1492828052847238_2817618929553022500_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_ohc=NBfbHPTd8M8Q7kNvwHOtdZz&_nc_oc=Ado13M3IlEbZd2a8S5bhNTuzGOywKAz47HQJd2nXKi1V7dOelA9s-19RGMDSzJUKeJU&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=USM8OPzyZilMcXQjGMqCvw&_nc_ss=7a30f&oh=00_AfzGNrd32WYd7Xm72JjqQS03-WIJ3hg3STkWcQuM_FcbWg&oe=69C32688" alt="Wypieki i torty">
+          </div>
+          <div class="gallery-item reveal">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/651877434_1492828062847237_2726480347924861913_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=W6Lod7i1LkQQ7kNvwHtWR0x&_nc_oc=AdolEfWDGuwrLub6_b9pnl1jjPWVvNLrLPzVGfY7yXe8u4vSlGJXP3rOOzPaDKgRs6k&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=kTSbnlzj3gXKULIBrDlp9g&_nc_ss=7a30f&oh=00_Afwv_jnukQGZ8034Pvm5pRwxXoNIOcNRYQHzIDumAa9QGA&oe=69C3234B" alt="Ciasta i słodkości">
+          </div>
+          <div class="gallery-item wide reveal">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/595049139_1410734117723299_2768063922030526024_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_ohc=B-cArOL85FkQ7kNvwGhT-co&_nc_oc=Adp8dGtv1DE4kQyrd27CYtBw9lMCiWXgZsykgnxglx59MFBcIXvUlQsL2r86PIMtO5k&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=joice4kZspSk5kVK3W46mg&_nc_ss=7a30f&oh=00_AfwG6iimcvxF6hkjRg70vmm3nmHPXXmJNJpv-4WWFqnawQ&oe=69C33BE5" alt="Torty na zamówienie">
+          </div>
+          <div class="gallery-item reveal">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/595241386_1410734081056636_1106813041378713607_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_ohc=16iUHLmZxeEQ7kNvwG4TnWb&_nc_oc=AdoP6wuahxFZU0jBNwnWBUkntGRkwWmYhRx3YAfMNLmAgAMYZR84ViatisAJkpX4Jrk&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=odbjJTAUi86pAIOdhTuvlQ&_nc_ss=7a30f&oh=00_Afw1qLmymaNskE44nBKJP8C9igulOEVlq8Bv5B2sfVID6A&oe=69C32517" alt="Ciasto i kawiarnia">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="oferta">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nasza oferta</span>
+          <h2>Wypieki na co dzień i na wielkie okazje.</h2>
+          <p>
+            Strona została rozpisana tak, żeby klient od razu widział szerokość oferty:
+            codzienna kawa i ciasto, słodkie boxy, torty zamówieniowe oraz realizacje premium.
+          </p>
+        </div>
+
+        <div class="offer-grid">
+          <article class="offer-card reveal">
+            <div class="offer-media">
+              <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/651225712_1492828092847234_2316156998118266344_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=I9lxWQNQhLcQ7kNvwGZvQKM&_nc_oc=Adpp7Qs6pzAerX86V4PsY4DfI4lARDp8PZ_PWNbh80wxxVKKRvJZYEPOzqzjFuVI2O8&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=7PaQnY-oetk6yrxbVRGzNQ&_nc_ss=7a30f&oh=00_AfxK-yWSMi0RqunsgstEaZ-r3y3l-PlIESqMEVy8Lvr5Sw&oe=69C33711" alt="Torty na zamówienie">
+            </div>
+            <div class="offer-body">
+              <div class="offer-top">
+                <h3>Torty na zamówienie</h3>
+                <span class="offer-pill">Premium</span>
+              </div>
+              <p>
+                Eleganckie, dopracowane i tworzone na specjalne okazje. Tort ma nie tylko
+                smakować, ale też być ozdobą stołu i wspomnieniem na lata.
+              </p>
+              <ul class="offer-list">
+                <li>Torty urodzinowe</li>
+                <li>Torty ślubne</li>
+                <li>Torty na chrzciny i komunie</li>
+                <li>Indywidualne zamówienia okolicznościowe</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="offer-card reveal">
+            <div class="offer-media">
+              <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/649531280_1492828089513901_368287922554906802_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_ohc=CtpUD8bKPccQ7kNvwHzoGTv&_nc_oc=AdpZLSfSPBLZPVf33TZ9XrU4FVreDoiAmlRxUE0s26YgtdEYeKbG4a_fQu5GgAfLrvc&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=cOcDdFOKqRRdsnmdyAYm-Q&_nc_ss=7a30f&oh=00_AfyhhBgyINo_9if1wA8yz7-umAOaQHC6ix5yaku7vsv3vg&oe=69C33035" alt="Ciasta i wypieki">
+            </div>
+            <div class="offer-body">
+              <div class="offer-top">
+                <h3>Ciasta i wypieki</h3>
+                <span class="offer-pill">Daily</span>
+              </div>
+              <p>
+                Klasyczne smaki i słodkie propozycje, które idealnie sprawdzają się
+                na rodzinny stół, spotkanie z bliskimi lub po prostu do kawy.
+              </p>
+              <ul class="offer-list">
+                <li>Ciasta domowe</li>
+                <li>Drożdżówki i słodkie wypieki</li>
+                <li>Słodkości na wynos</li>
+                <li>Idealne na rodzinne okazje</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="offer-card reveal">
+            <div class="offer-media">
+              <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/651412806_1492828096180567_5705757916829207303_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_ohc=c5Hm61fTjwEQ7kNvwEYXASq&_nc_oc=AdomqBxcDoiL5OjK9MTba1sE8Dpdzt2eoOnAAggEPLau6RBf4jVD7oE0xdxAR8bXq28&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=PuVuQfMZ-dleYX-K9Sab4w&_nc_ss=7a30f&oh=00_AfyaGIbW7SdPkplX479rS_eGfHhovsfQ0UgXlagd8D0KEQ&oe=69C32B22" alt="Mini kafejka Helmond">
+            </div>
+            <div class="offer-body">
+              <div class="offer-top">
+                <h3>Mini kafejka</h3>
+                <span class="offer-pill">Cafe</span>
+              </div>
+              <p>
+                Wpadnij na kawę, usiądź na chwilę i wybierz coś pysznego. To miejsce,
+                które łączy przyjemny klimat z pięknymi wypiekami.
+              </p>
+              <ul class="offer-list">
+                <li>Kawa na miejscu</li>
+                <li>Ciasto do kawy</li>
+                <li>Przytulna atmosfera</li>
+                <li>Słodka przerwa w centrum Helmond</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="torty">
+      <div class="container custom-wrap">
+        <div class="custom-panel reveal">
+          <span class="eyebrow">Torty szyte pod okazję</span>
+          <h3>Masz ważny dzień? Zadbamy o słodki finał.</h3>
+          <p>
+            Tort na zamówienie to coś więcej niż deser. To część całej oprawy wydarzenia,
+            dlatego stawiamy na estetykę, dopasowanie do okazji i smak, który zostaje w pamięci.
+          </p>
+          <p>
+            Niezależnie od tego, czy chodzi o tort ślubny, urodzinowy czy inny wyjątkowy projekt,
+            możesz liczyć na indywidualne podejście i piękne wykonanie.
+          </p>
+
+          <div class="steps">
+            <div class="step">
+              <div class="step-num">01</div>
+              <div>
+                <h4>Kontakt i omówienie okazji</h4>
+                <p>Powiedz nam, czego potrzebujesz, na kiedy i w jakim stylu ma być przygotowany tort.</p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-num">02</div>
+              <div>
+                <h4>Ustalenie detali</h4>
+                <p>Dobieramy charakter wypieku, wygląd, wielkość oraz ogólną koncepcję zamówienia.</p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-num">03</div>
+              <div>
+                <h4>Realizacja z efektem wow</h4>
+                <p>Tworzymy tort, który robi wrażenie wizualnie i smakowo – dokładnie tak, jak powinien.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="custom-gallery reveal">
+          <div class="photo tall">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/595049139_1410734117723299_2768063922030526024_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_ohc=B-cArOL85FkQ7kNvwGhT-co&_nc_oc=Adp8dGtv1DE4kQyrd27CYtBw9lMCiWXgZsykgnxglx59MFBcIXvUlQsL2r86PIMtO5k&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=joice4kZspSk5kVK3W46mg&_nc_ss=7a30f&oh=00_AfwG6iimcvxF6hkjRg70vmm3nmHPXXmJNJpv-4WWFqnawQ&oe=69C33BE5" alt="Tort okolicznościowy">
+          </div>
+          <div class="photo">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/595241386_1410734081056636_1106813041378713607_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_ohc=16iUHLmZxeEQ7kNvwG4TnWb&_nc_oc=AdoP6wuahxFZU0jBNwnWBUkntGRkwWmYhRx3YAfMNLmAgAMYZR84ViatisAJkpX4Jrk&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=odbjJTAUi86pAIOdhTuvlQ&_nc_ss=7a30f&oh=00_Afw1qLmymaNskE44nBKJP8C9igulOEVlq8Bv5B2sfVID6A&oe=69C32517" alt="Tort premium">
+          </div>
+          <div class="photo">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/651877434_1492828062847237_2726480347924861913_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=W6Lod7i1LkQQ7kNvwHtWR0x&_nc_oc=AdolEfWDGuwrLub6_b9pnl1jjPWVvNLrLPzVGfY7yXe8u4vSlGJXP3rOOzPaDKgRs6k&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=kTSbnlzj3gXKULIBrDlp9g&_nc_ss=7a30f&oh=00_Afwv_jnukQGZ8034Pvm5pRwxXoNIOcNRYQHzIDumAa9QGA&oe=69C3234B" alt="Słodkie zamówienia">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="opinie">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Opinie klientów</span>
+          <h2>To nie są puste hasła. Klienci naprawdę to kochają.</h2>
+          <p>
+            Na stronie premium taka sekcja jest obowiązkowa, bo buduje zaufanie od razu.
+            Poniżej wkomponowałem najważniejsze opinie w elegancki układ.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="rating-card reveal">
+            <span class="mini">Rekomendacje</span>
+            <div class="big">100%</div>
+            <div class="stars">★★★★★</div>
+            <p>
+              W oparciu o 63 opinie klientów Sweet Sisters Helmond jest miejscem,
+              które zostało wprost polecone przez osoby zachwycone smakiem, tortami
+              i klimatem kafejki. To bardzo mocny sygnał jakości dla nowych klientów.
+            </p>
+          </div>
+
+          <div class="quote-list">
+            <div class="quote reveal">
+              <p>
+                Najlepsza cukiernia w jakiejkolwiek byłam. Teraz mieszkam w Polsce
+                i bardzo mi brakuje takiego wspaniałego miejsca z pysznymi ciastami.
+              </p>
+              <strong>Żaneta Gołębiewska</strong>
+            </div>
+
+            <div class="quote reveal">
+              <p>
+                Przepyszne ciasta, smaczne drożdżówki, pyszna kawka na miejscu.
+                Ale wisienką był tort ślubny. Polecam wszystkim serdecznie.
+              </p>
+              <strong>Katarzyna Maria</strong>
+            </div>
+
+            <div class="quote reveal">
+              <p>
+                Wypieki mają przepyszne i oferty zawsze bardzo interesujące jeśli chodzi
+                o smaki. Jak najbardziej polecam.
+              </p>
+              <strong>Mar Kujawa</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kontakt">
+      <div class="container visit-wrap">
+        <div class="info-panel reveal">
+          <span class="eyebrow">Kontakt i odwiedziny</span>
+          <h3>Wpadnij do nas albo złóż zamówienie.</h3>
+          <p>
+            Jeśli chcesz zamówić tort, zapytać o wypieki albo po prostu odwiedzić naszą mini kafejkę,
+            wszystkie najważniejsze informacje znajdziesz poniżej.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-icon">⌂</div>
+              <div>
+                <strong>Adres</strong>
+                <span>Markt 203, Helmond, Netherlands, 5701RJ</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">☎</div>
+              <div>
+                <strong>Telefon</strong>
+                <a href="tel:+31682349097">+31 6 82349097</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <strong>E-mail</strong>
+                <a href="mailto:sweetsistershelmond@gmail.com">sweetsistershelmond@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hours">
+            <h4>Godziny odwiedzin / kontaktu</h4>
+            <div class="hours-row"><span>Poniedziałek – Piątek</span><span>Kontakt telefoniczny</span></div>
+            <div class="hours-row"><span>Sobota</span><span>Zamówienia i odbiory</span></div>
+            <div class="hours-row"><span>Niedziela</span><span>Według ustaleń</span></div>
+          </div>
+        </div>
+
+        <div class="map-card reveal">
+          <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/650971051_1492828076180569_318469688470430391_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=vfpSf0Svu-MQ7kNvwGwvo7s&_nc_oc=AdpI4jrW145YvSv8tMjgADd2j5QY_c-AGBuV-PbaPyWCahrp5887KG6lndnFTHpkOps&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=32dWWMU1Vb9J7D2pnsO3oA&_nc_ss=7a30f&oh=00_AfwazemObNA4YMDIWoO_FgY-boWnImYaC6-q5ufUZBxu8w&oe=69C33FC7" alt="Sweet Sisters Helmond">
+          <div class="map-overlay">
+            <h4>Sweet Sisters Helmond</h4>
+            <p>
+              Zamów tort na wyjątkową okazję albo odwiedź nas na kawę i świeże ciasto.
+              To słodki adres, który warto zapamiętać.
+            </p>
+            <a href="https://maps.google.com/?q=Markt+203,+5701RJ+Helmond" target="_blank" rel="noopener noreferrer">
+              Otwórz lokalizację
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-grid">
+            <div>
+              <h3>Zrób zamówienie, które wszyscy zapamiętają.</h3>
+              <p>
+                Szukasz tortu na ważną okazję, pięknego słodkiego stołu albo po prostu
+                miejsca z pysznymi ciastami i kawą w Helmond? Sweet Sisters Helmond to
+                połączenie smaku, jakości i estetyki w wersji premium.
+              </p>
+            </div>
+
+            <div class="cta-actions">
+              <a href="tel:+31682349097" class="btn btn-light">Zadzwoń teraz</a>
+              <a href="mailto:sweetsistershelmond@gmail.com" class="btn btn-outline">Napisz e-mail</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/553962681_1338559341607444_50220674281910498_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=Gj0U_rknSd4Q7kNvwErNa3b&_nc_oc=AdryeBCPbCSETwg-Gh1hKIgmy1e52AOEC4PfllhnteROJPI1zy0XA9lcUHYcUGoxLqE&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=nT9aWNYg9F3scR1LwGk0GQ&_nc_ss=7a30f&oh=00_AfybqLVFGBsgy9H4tsztGcudjQHk6adG5BmzDGI6KVbkcA&oe=69C352F2" alt="Sweet Sisters logo">
+        <div class="footer-brand-text">
+          <strong>Sweet Sisters Helmond</strong>
+          <span>Torty na zamówienie • Ciasta • Mini kafejka</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#o-nas">O nas</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Zamknij">✕</button>
+    <img src="" alt="Powiększone zdjęcie" id="lightboxImage">
+  </div>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileNav = document.getElementById('mobileNav');
+
+    window.addEventListener('scroll', () => {
+      if(window.scrollY > 20){
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    menuToggle.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+      });
+    });
+
+    const reveals = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    reveals.forEach(el => revealObserver.observe(el));
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.gallery-item img, .custom-gallery img, .about-visual img, .offer-media img, .hero-card-main img, .hero-card-secondary img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImage.src = img.src;
+        lightboxImage.alt = img.alt;
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeLightbox(){
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        lightboxImage.src = '';
+      }, 200);
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', (e) => {
+      if(e.target === lightbox){
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if(e.key === 'Escape'){
+        closeLightbox();
+      }
+    });
+  </script>
+</body>
+</html>
